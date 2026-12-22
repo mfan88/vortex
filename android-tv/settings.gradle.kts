@@ -15,4 +15,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "vortex-tv"
-include(":core", ":playback")
+include(":app", ":screens", ":core", ":playback")

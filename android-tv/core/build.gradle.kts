@@ -4,7 +4,7 @@ plugins {
 
 android {
     namespace = "io.github.mfan88.vortex.core"
-    compileSdk = 37
+    compileSdk { version = release(37) { minorApiLevel = 1 } }
     defaultConfig { minSdk = 24 }
     // The Jellyfin SDK uses java.time, which API 24 and 25 lack.
     compileOptions { isCoreLibraryDesugaringEnabled = true }
