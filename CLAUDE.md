@@ -38,7 +38,7 @@ Do a task yourself when it takes a few tool calls. Otherwise use the cheapest ag
 | Agent | Use for |
 |---|---|
 | `scout` | Finding code, reading docs, condensing long logs |
-| `tracker` | Creating and updating Linear issues |
+| `tracker` | Creating, updating and deleting Linear issues |
 | `test-runner` | Builds, tests, lint |
 | `apple-engineer` | Swift outside the playback session |
 | `tv-engineer` | Kotlin outside the playback session |
@@ -46,7 +46,8 @@ Do a task yourself when it takes a few tool calls. Otherwise use the cheapest ag
 | `designer` | Figma, storyboards, design spec |
 | `reviewer` | PR review before merge |
 
-- Per issue: designer and approval if it changes UI, then one engineer, then reviewer, then merge, then tracker.
+- Per issue: designer and approval if it changes UI, then one engineer, then reviewer, then merge, then tracker to delete the finished issue.
+- Finished Linear issues are deleted, not moved to Done. This covers only issues in this app's Linear project, and only once the work is merged or otherwise complete.
 - Run the Apple and TV engineers in parallel only on separate issues.
 - Put any plan or Figma link an agent needs in its brief.
 - A brief names the issue, the goal, the files or folder, the design node if any, and what done means. Link to sources instead of pasting them.
