@@ -1,0 +1,18 @@
+# Local only
+.DS_Store
+.claude/settings.local.json
+.claude/worktrees/
+.env*
+local.properties
+*.jks
+*.keystore
+
+# Apple
+.build/
+DerivedData/
+xcuserdata/
+
+# Android
+.gradle/
+.kotlin/
+build/
