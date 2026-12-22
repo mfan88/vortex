@@ -16,3 +16,6 @@ xcuserdata/
 .gradle/
 .kotlin/
 build/
+
+# Test media
+testing/clips/media/
