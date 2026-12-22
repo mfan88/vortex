@@ -1,0 +1,5 @@
+// Put DEVELOPMENT_TEAM in Signing.local.xcconfig (gitignored). See README.md.
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_IDENTITY[sdk=macosx*] = -
+
+#include? "Signing.local.xcconfig"
