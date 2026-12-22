@@ -13,3 +13,13 @@ The first run creates an admin, the users `tester-one` and `tester-two`, and the
 - `servers.py down` stops both and keeps their data. `servers.py reset` deletes everything, including the passwords.
 
 After adding clips, scan the library from the Jellyfin dashboard.
+
+## Signing in to Seerr
+
+`seerr_sign_in.py` signs a test user in to Seerr with only their Jellyfin session, requests a film, checks who it belongs to, and removes it again. It passed on Jellyfin 12.4 with Seerr 3.5.2, so both apps use this flow:
+
+1. `POST /auth/jellyfin/quickconnect/initiate` on Seerr returns a code and a secret.
+2. `POST /QuickConnect/Authorize?code=…` on Jellyfin approves the code with the app's own token.
+3. `POST /auth/jellyfin/quickconnect/authenticate` on Seerr, with the secret, returns a session cookie.
+
+If Quick Connect is turned off on the server, the app asks for the Jellyfin password once instead.
