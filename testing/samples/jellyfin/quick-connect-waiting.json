@@ -1,0 +1,10 @@
+{
+  "Authenticated": false,
+  "Secret": "SAMPLE_SECRET",
+  "Code": "892949",
+  "DeviceId": "vortex-test-setup",
+  "DeviceName": "script",
+  "AppName": "Vortex test setup",
+  "AppVersion": "1",
+  "DateAdded": "2026-12-22T03:45:57.7271071Z"
+}

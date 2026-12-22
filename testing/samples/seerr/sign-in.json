@@ -1,0 +1,22 @@
+{
+  "permissions": 32,
+  "warnings": [],
+  "id": 2,
+  "plexUsername": null,
+  "jellyfinUsername": "tester-one",
+  "username": null,
+  "recoveryLinkExpirationDate": null,
+  "userType": 3,
+  "jellyfinUserId": "ca3e5c24c1f6404295ec8b3aa55635a4",
+  "avatar": "/avatarproxy/ca3e5c24c1f6404295ec8b3aa55635a4?v=null",
+  "avatarETag": null,
+  "avatarVersion": null,
+  "movieQuotaLimit": null,
+  "movieQuotaDays": null,
+  "tvQuotaLimit": null,
+  "tvQuotaDays": null,
+  "createdAt": "2026-12-22T03:43:50.000Z",
+  "updatedAt": "2026-12-22T03:44:02.000Z",
+  "requestCount": 0,
+  "displayName": "tester-one"
+}

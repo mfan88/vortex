@@ -1,0 +1,135 @@
+{
+  "page": 1,
+  "totalPages": 3,
+  "totalResults": 60,
+  "results": [
+    {
+      "id": 603,
+      "mediaType": "movie",
+      "adult": false,
+      "genreIds": [
+        28,
+        878
+      ],
+      "originalLanguage": "en",
+      "originalTitle": "The Matrix",
+      "overview": "Overview.",
+      "popularity": 49.3155,
+      "releaseDate": "1999-03-31",
+      "title": "The Matrix",
+      "video": false,
+      "voteAverage": 8.268,
+      "voteCount": 29583,
+      "backdropPath": "/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+      "posterPath": "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+      "mediaInfo": {
+        "downloadStatus": [],
+        "downloadStatus4k": [],
+        "id": 1,
+        "mediaType": "movie",
+        "tmdbId": 603,
+        "tvdbId": null,
+        "imdbId": null,
+        "status": 1,
+        "status4k": 1,
+        "createdAt": "2026-12-22T03:44:02.000Z",
+        "updatedAt": "2026-12-22T03:44:49.000Z",
+        "lastSeasonChange": "2026-12-22T03:44:02.000Z",
+        "mediaAddedAt": "2026-12-22T03:44:02.000Z",
+        "serviceId": null,
+        "serviceId4k": null,
+        "externalServiceId": null,
+        "externalServiceId4k": null,
+        "externalServiceSlug": null,
+        "externalServiceSlug4k": null,
+        "ratingKey": null,
+        "ratingKey4k": null,
+        "jellyfinMediaId": null,
+        "jellyfinMediaId4k": null,
+        "watchlists": []
+      }
+    },
+    {
+      "id": 604,
+      "mediaType": "movie",
+      "adult": false,
+      "genreIds": [
+        28,
+        53,
+        878
+      ],
+      "originalLanguage": "en",
+      "originalTitle": "The Matrix Reloaded",
+      "overview": "Overview.",
+      "popularity": 17.048,
+      "releaseDate": "2003-05-15",
+      "title": "The Matrix Reloaded",
+      "video": false,
+      "voteAverage": 7.09,
+      "voteCount": 12695,
+      "backdropPath": "/ihOJcrorpDQtHTzIOrobbOhpJsj.jpg",
+      "posterPath": "/8xEVAe84zlL9rkfYT6dZXero4KK.jpg"
+    },
+    {
+      "id": 624860,
+      "mediaType": "movie",
+      "adult": false,
+      "genreIds": [
+        878,
+        28,
+        12
+      ],
+      "originalLanguage": "en",
+      "originalTitle": "The Matrix Resurrections",
+      "overview": "Overview.",
+      "popularity": 11.5073,
+      "releaseDate": "2021-12-16",
+      "title": "The Matrix Resurrections",
+      "video": false,
+      "voteAverage": 6.294,
+      "voteCount": 6971,
+      "backdropPath": "/eNI7PtK6DEYgZmHWP9gQNuff8pv.jpg",
+      "posterPath": "/8c4a8kE7PizaGQQnditMmI1xbRp.jpg"
+    },
+    {
+      "id": 605,
+      "mediaType": "movie",
+      "adult": false,
+      "genreIds": [
+        28,
+        53,
+        878
+      ],
+      "originalLanguage": "en",
+      "originalTitle": "The Matrix Revolutions",
+      "overview": "Overview.",
+      "popularity": 12.0888,
+      "releaseDate": "2003-11-05",
+      "title": "The Matrix Revolutions",
+      "video": false,
+      "voteAverage": 6.767,
+      "voteCount": 11463,
+      "backdropPath": "/533xAMhhVyjTy8hwMUFEt5TuDfR.jpg",
+      "posterPath": "/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg"
+    },
+    {
+      "id": 14543,
+      "mediaType": "movie",
+      "adult": false,
+      "genreIds": [
+        99
+      ],
+      "originalLanguage": "en",
+      "originalTitle": "The Matrix Revisited",
+      "overview": "Overview.",
+      "popularity": 1.3139,
+      "releaseDate": "2001-11-19",
+      "title": "The Matrix Revisited",
+      "video": false,
+      "voteAverage": 6.954,
+      "voteCount": 218,
+      "backdropPath": "/lBdXACywnLwKUZmZkZ87djDQBeV.jpg",
+      "posterPath": "/fNG2JOskhQnttmAaj2knM5h59Io.jpg"
+    }
+  ]
+}

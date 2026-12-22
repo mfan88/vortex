@@ -1,0 +1,30 @@
+{
+  "Items": [
+    {
+      "Name": "Vortex Test Show",
+      "ServerId": "43e79c0ab308439194a3a0a04416de17",
+      "Id": "5a8696decd9fa9f9300598f5cf162262",
+      "ChannelId": null,
+      "IsFolder": true,
+      "Type": "Series",
+      "UserData": {
+        "PlayedPercentage": 0,
+        "UnplayedItemCount": 6,
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 0,
+        "IsFavorite": false,
+        "Played": false,
+        "Key": "5a8696de-cd9f-a9f9-3005-98f5cf162262",
+        "ItemId": "5a8696decd9fa9f9300598f5cf162262"
+      },
+      "AirDays": [],
+      "ImageTags": {},
+      "BackdropImageTags": [],
+      "ImageBlurHashes": {},
+      "LocationType": "FileSystem",
+      "MediaType": "Unknown"
+    }
+  ],
+  "TotalRecordCount": 1,
+  "StartIndex": 0
+}

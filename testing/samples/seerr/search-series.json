@@ -1,0 +1,112 @@
+{
+  "page": 1,
+  "totalPages": 7,
+  "totalResults": 122,
+  "results": [
+    {
+      "id": 1044,
+      "firstAirDate": "2006-03-05",
+      "genreIds": [
+        99
+      ],
+      "mediaType": "tv",
+      "name": "Planet Earth",
+      "originCountry": [
+        "GB"
+      ],
+      "originalLanguage": "en",
+      "originalName": "Planet Earth",
+      "overview": "Overview.",
+      "popularity": 20.8308,
+      "voteAverage": 8.654,
+      "voteCount": 1354,
+      "backdropPath": "/rsQDFOcMvmX93MNot0bwLaRi9hK.jpg",
+      "posterPath": "/bNcNxUtZ520d5de5s78onoiSiwQ.jpg"
+    },
+    {
+      "id": 68595,
+      "firstAirDate": "2016-11-06",
+      "genreIds": [
+        99,
+        10751
+      ],
+      "mediaType": "tv",
+      "name": "Planet Earth II",
+      "originCountry": [
+        "GB"
+      ],
+      "originalLanguage": "en",
+      "originalName": "Planet Earth II",
+      "overview": "Overview.",
+      "popularity": 10.6633,
+      "voteAverage": 8.653,
+      "voteCount": 1015,
+      "backdropPath": "/mGcfMh6BndPUdKVvC5nLGKyZMa9.jpg",
+      "posterPath": "/5maYKYzWpE68ycxGh1luu4P2LOS.jpg"
+    },
+    {
+      "id": 116156,
+      "firstAirDate": "2023-10-22",
+      "genreIds": [
+        99,
+        10751
+      ],
+      "mediaType": "tv",
+      "name": "Planet Earth III",
+      "originCountry": [
+        "GB"
+      ],
+      "originalLanguage": "en",
+      "originalName": "Planet Earth III",
+      "overview": "Overview.",
+      "popularity": 7.3455,
+      "voteAverage": 8.631,
+      "voteCount": 84,
+      "backdropPath": "/3TOUvY2NZx8r31UHA3CQdRAY271.jpg",
+      "posterPath": "/5jr6ulNc6u613cmT7di7MtfusjC.jpg"
+    },
+    {
+      "id": 68179,
+      "mediaType": "movie",
+      "adult": false,
+      "genreIds": [
+        16,
+        35,
+        12,
+        10751,
+        878
+      ],
+      "originalLanguage": "en",
+      "originalTitle": "Escape from Planet Earth",
+      "overview": "Overview.",
+      "popularity": 3.6968,
+      "releaseDate": "2013-02-14",
+      "title": "Escape from Planet Earth",
+      "video": false,
+      "voteAverage": 5.8,
+      "voteCount": 869,
+      "backdropPath": "/dlReM2zDrOfkvrJj9R96XmhNdS4.jpg",
+      "posterPath": "/9la0CSCJqwh6io3yk4Xv3aEZxEA.jpg"
+    },
+    {
+      "id": 15723,
+      "firstAirDate": "1989-03-01",
+      "genreIds": [
+        10765
+      ],
+      "mediaType": "tv",
+      "name": "Hard Time on Planet Earth",
+      "originCountry": [
+        "US"
+      ],
+      "originalLanguage": "en",
+      "originalName": "Hard Time on Planet Earth",
+      "overview": "Overview.",
+      "popularity": 4.7747,
+      "voteAverage": 6.3,
+      "voteCount": 11,
+      "backdropPath": "/klOKj6FSImpUM7bD8hffzYuvO8Y.jpg",
+      "posterPath": "/vjT89xJZ8SAAhR0FobciczwBhEw.jpg"
+    }
+  ]
+}

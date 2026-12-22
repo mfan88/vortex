@@ -1,0 +1,126 @@
+{
+  "Items": [
+    {
+      "Name": "AV1 4K HDR10 AAC",
+      "ServerId": "43e79c0ab308439194a3a0a04416de17",
+      "Id": "e056152f9637926c774a52c5826d35b3",
+      "Container": "mkv",
+      "ChannelId": null,
+      "RunTimeTicks": 300300000,
+      "IsFolder": false,
+      "Type": "Movie",
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 0,
+        "IsFavorite": false,
+        "Played": false,
+        "Key": "e056152f-9637-926c-774a-52c5826d35b3",
+        "ItemId": "e056152f9637926c774a52c5826d35b3"
+      },
+      "VideoType": "VideoFile",
+      "ImageTags": {},
+      "BackdropImageTags": [],
+      "ImageBlurHashes": {},
+      "LocationType": "FileSystem",
+      "MediaType": "Video"
+    },
+    {
+      "Name": "H264 25 fps",
+      "ServerId": "43e79c0ab308439194a3a0a04416de17",
+      "Id": "c261dac5c5ed9518ff0ca369f088d99c",
+      "Container": "mkv",
+      "ChannelId": null,
+      "RunTimeTicks": 300210000,
+      "IsFolder": false,
+      "Type": "Movie",
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 0,
+        "IsFavorite": false,
+        "Played": false,
+        "Key": "c261dac5-c5ed-9518-ff0c-a369f088d99c",
+        "ItemId": "c261dac5c5ed9518ff0ca369f088d99c"
+      },
+      "VideoType": "VideoFile",
+      "ImageTags": {},
+      "BackdropImageTags": [],
+      "ImageBlurHashes": {},
+      "LocationType": "FileSystem",
+      "MediaType": "Video"
+    },
+    {
+      "Name": "H264 AAC",
+      "ServerId": "43e79c0ab308439194a3a0a04416de17",
+      "Id": "aceb9e008548bb33d20329e8476e46c2",
+      "Container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "ChannelId": null,
+      "RunTimeTicks": 300300000,
+      "IsFolder": false,
+      "Type": "Movie",
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 0,
+        "IsFavorite": false,
+        "Played": false,
+        "Key": "aceb9e00-8548-bb33-d203-29e8476e46c2",
+        "ItemId": "aceb9e008548bb33d20329e8476e46c2"
+      },
+      "VideoType": "VideoFile",
+      "ImageTags": {},
+      "BackdropImageTags": [],
+      "ImageBlurHashes": {},
+      "LocationType": "FileSystem",
+      "MediaType": "Video"
+    },
+    {
+      "Name": "H264 AC3 5.1",
+      "ServerId": "43e79c0ab308439194a3a0a04416de17",
+      "Id": "bc2d145d7d2805a14321ceb83a3c9e0d",
+      "Container": "mkv",
+      "ChannelId": null,
+      "RunTimeTicks": 300300000,
+      "IsFolder": false,
+      "Type": "Movie",
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 0,
+        "IsFavorite": false,
+        "Played": false,
+        "Key": "bc2d145d-7d28-05a1-4321-ceb83a3c9e0d",
+        "ItemId": "bc2d145d7d2805a14321ceb83a3c9e0d"
+      },
+      "VideoType": "VideoFile",
+      "ImageTags": {},
+      "BackdropImageTags": [],
+      "ImageBlurHashes": {},
+      "LocationType": "FileSystem",
+      "MediaType": "Video"
+    },
+    {
+      "Name": "HEVC 4K HDR10 EAC3",
+      "ServerId": "43e79c0ab308439194a3a0a04416de17",
+      "Id": "5c55dca28a5e0b9f05a7f939ea32a050",
+      "Container": "mkv",
+      "ChannelId": null,
+      "RunTimeTicks": 300300000,
+      "IsFolder": false,
+      "Type": "Movie",
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 0,
+        "IsFavorite": false,
+        "Played": false,
+        "Key": "5c55dca2-8a5e-0b9f-05a7-f939ea32a050",
+        "ItemId": "5c55dca28a5e0b9f05a7f939ea32a050"
+      },
+      "VideoType": "VideoFile",
+      "ImageTags": {},
+      "BackdropImageTags": [],
+      "ImageBlurHashes": {},
+      "LocationType": "FileSystem",
+      "MediaType": "Video"
+    }
+  ],
+  "TotalRecordCount": 13,
+  "StartIndex": 0
+}

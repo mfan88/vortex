@@ -1,0 +1,126 @@
+{
+  "Items": [
+    {
+      "Name": "HEVC 59.94 fps",
+      "ServerId": "43e79c0ab308439194a3a0a04416de17",
+      "Id": "52a66526aa36f7831710290085d879db",
+      "Container": "mkv",
+      "ChannelId": null,
+      "RunTimeTicks": 300210000,
+      "IsFolder": false,
+      "Type": "Movie",
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 0,
+        "IsFavorite": false,
+        "Played": false,
+        "Key": "52a66526-aa36-f783-1710-290085d879db",
+        "ItemId": "52a66526aa36f7831710290085d879db"
+      },
+      "VideoType": "VideoFile",
+      "ImageTags": {},
+      "BackdropImageTags": [],
+      "ImageBlurHashes": {},
+      "LocationType": "FileSystem",
+      "MediaType": "Video"
+    },
+    {
+      "Name": "HEVC DTS 5.1",
+      "ServerId": "43e79c0ab308439194a3a0a04416de17",
+      "Id": "c82dc28ffb90bf89588a53876fb04ea1",
+      "Container": "mkv",
+      "ChannelId": null,
+      "RunTimeTicks": 300300000,
+      "IsFolder": false,
+      "Type": "Movie",
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 0,
+        "IsFavorite": false,
+        "Played": false,
+        "Key": "c82dc28f-fb90-bf89-588a-53876fb04ea1",
+        "ItemId": "c82dc28ffb90bf89588a53876fb04ea1"
+      },
+      "VideoType": "VideoFile",
+      "ImageTags": {},
+      "BackdropImageTags": [],
+      "ImageBlurHashes": {},
+      "LocationType": "FileSystem",
+      "MediaType": "Video"
+    },
+    {
+      "Name": "HEVC SDR AAC",
+      "ServerId": "43e79c0ab308439194a3a0a04416de17",
+      "Id": "406f159bbc8e74ab07f505a623b801a0",
+      "Container": "mkv",
+      "ChannelId": null,
+      "RunTimeTicks": 300300000,
+      "IsFolder": false,
+      "Type": "Movie",
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 0,
+        "IsFavorite": false,
+        "Played": false,
+        "Key": "406f159b-bc8e-74ab-07f5-05a623b801a0",
+        "ItemId": "406f159bbc8e74ab07f505a623b801a0"
+      },
+      "VideoType": "VideoFile",
+      "ImageTags": {},
+      "BackdropImageTags": [],
+      "ImageBlurHashes": {},
+      "LocationType": "FileSystem",
+      "MediaType": "Video"
+    },
+    {
+      "Name": "HEVC TrueHD 5.1",
+      "ServerId": "43e79c0ab308439194a3a0a04416de17",
+      "Id": "9b905752e5ea10d7a4351670c084dfc6",
+      "Container": "mkv",
+      "ChannelId": null,
+      "RunTimeTicks": 300300000,
+      "IsFolder": false,
+      "Type": "Movie",
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 0,
+        "IsFavorite": false,
+        "Played": false,
+        "Key": "9b905752-e5ea-10d7-a435-1670c084dfc6",
+        "ItemId": "9b905752e5ea10d7a4351670c084dfc6"
+      },
+      "VideoType": "VideoFile",
+      "ImageTags": {},
+      "BackdropImageTags": [],
+      "ImageBlurHashes": {},
+      "LocationType": "FileSystem",
+      "MediaType": "Video"
+    },
+    {
+      "Name": "Lip sync",
+      "ServerId": "43e79c0ab308439194a3a0a04416de17",
+      "Id": "b91c092d4082a9eb81b8f22b622516fd",
+      "Container": "mkv",
+      "ChannelId": null,
+      "RunTimeTicks": 300300000,
+      "IsFolder": false,
+      "Type": "Movie",
+      "UserData": {
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 0,
+        "IsFavorite": false,
+        "Played": false,
+        "Key": "b91c092d-4082-a9eb-81b8-f22b622516fd",
+        "ItemId": "b91c092d4082a9eb81b8f22b622516fd"
+      },
+      "VideoType": "VideoFile",
+      "ImageTags": {},
+      "BackdropImageTags": [],
+      "ImageBlurHashes": {},
+      "LocationType": "FileSystem",
+      "MediaType": "Video"
+    }
+  ],
+  "TotalRecordCount": 13,
+  "StartIndex": 5
+}
