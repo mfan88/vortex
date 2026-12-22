@@ -70,6 +70,8 @@ The session keeps a **floor**: the highest-quality step it may still ask for. It
 | 3 | false | true | false |
 | 4 | false | false | false |
 
+Always send `MediaSourceId` and `AudioStreamIndex`, read from the item's media streams. Without them, a file whose audio track has no default flag skips the server's audio check, so it answers direct play even when the profile lacks that codec. Seen on 12.4 with DTS, TrueHD and AC-3.
+
 `EnableDirectStream` and `EnableTranscoding` are always true. The server can answer with a lower step than the floor, never a higher one. Work out the step from the chosen media source:
 
 1. `SupportsDirectPlay` is true: step 1.
