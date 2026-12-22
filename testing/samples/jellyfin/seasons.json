@@ -1,0 +1,58 @@
+{
+  "Items": [
+    {
+      "Name": "Season 1",
+      "ServerId": "43e79c0ab308439194a3a0a04416de17",
+      "Id": "68c24de1f061dbe6e6dff9eb02a075a3",
+      "ChannelId": null,
+      "IndexNumber": 1,
+      "IsFolder": true,
+      "Type": "Season",
+      "UserData": {
+        "PlayedPercentage": 0,
+        "UnplayedItemCount": 3,
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 0,
+        "IsFavorite": false,
+        "Played": false,
+        "Key": "5a8696de-cd9f-a9f9-3005-98f5cf162262001",
+        "ItemId": "68c24de1f061dbe6e6dff9eb02a075a3"
+      },
+      "SeriesName": "Vortex Test Show",
+      "SeriesId": "5a8696decd9fa9f9300598f5cf162262",
+      "ImageTags": {},
+      "BackdropImageTags": [],
+      "ImageBlurHashes": {},
+      "LocationType": "FileSystem",
+      "MediaType": "Unknown"
+    },
+    {
+      "Name": "Season 2",
+      "ServerId": "43e79c0ab308439194a3a0a04416de17",
+      "Id": "a56545c54c7015d3f8af73630658aa93",
+      "ChannelId": null,
+      "IndexNumber": 2,
+      "IsFolder": true,
+      "Type": "Season",
+      "UserData": {
+        "PlayedPercentage": 0,
+        "UnplayedItemCount": 3,
+        "PlaybackPositionTicks": 0,
+        "PlayCount": 0,
+        "IsFavorite": false,
+        "Played": false,
+        "Key": "5a8696de-cd9f-a9f9-3005-98f5cf162262002",
+        "ItemId": "a56545c54c7015d3f8af73630658aa93"
+      },
+      "SeriesName": "Vortex Test Show",
+      "SeriesId": "5a8696decd9fa9f9300598f5cf162262",
+      "ImageTags": {},
+      "BackdropImageTags": [],
+      "ImageBlurHashes": {},
+      "LocationType": "FileSystem",
+      "MediaType": "Unknown"
+    }
+  ],
+  "TotalRecordCount": 2,
+  "StartIndex": 0
+}
