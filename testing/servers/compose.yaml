@@ -1,0 +1,23 @@
+# Test servers, separate from any daily server. Started and set up by servers.py.
+name: vortex-test
+services:
+  jellyfin:
+    image: jellyfin/jellyfin:12.4
+    ports: ["18096:8096"]
+    volumes:
+      - jellyfin-config:/config
+      - jellyfin-cache:/cache
+      - ${VORTEX_MEDIA:-../clips/media}:/media:ro
+    restart: unless-stopped
+  seerr:
+    image: ghcr.io/seerr-team/seerr:v3.5.2
+    init: true
+    ports: ["15055:5055"]
+    volumes:
+      - seerr-config:/app/config
+    depends_on: [jellyfin]
+    restart: unless-stopped
+volumes:
+  jellyfin-config:
+  jellyfin-cache:
+  seerr-config:

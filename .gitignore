@@ -19,3 +19,5 @@ build/
 
 # Test media
 testing/clips/media/
+testing/servers/credentials.json
+__pycache__/
